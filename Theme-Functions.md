@@ -1,3 +1,30 @@
 # Theme Functions
 
-`ms_get_icon($resourceFilename)`
+`ms_get_icon( string $resourceFilename )`
+
+Retrieves the full path of the specified icon from the current favicon set.
+
+***
+
+## Description
+
+The path returned is based on the option set in MasterSlice > Settings and by default is set to the masterslice favicon set.
+
+To generate compatible favicon sets you can use a service like `https://realfavicongenerator.net`
+
+### Parameters
+
+`$resourceFilename`
+  _(string) (required) Filename of favicon set file to retrieve._
+
+***
+
+### Return
+
+  _(string) Full path to the specified filename relative to the theme
+
+***
+
+### Source
+
+File: 
