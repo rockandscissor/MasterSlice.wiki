@@ -3,6 +3,9 @@ These are the built in theme functions that simplify common developer tasks to r
 [ms_get_icon](#ms_get_icon-string-resourcefilename-) - _Get a specified favicon from the current set_  
 [ms_get_color](#ms_get_color-string-storedcolorname--masterslice-) - _Get a stored colour from the theme palette_  
 
+***
+***
+
 ### `ms_get_icon( string $resourceFilename )`
 
 Retrieves the full path of the specified icon from the current favicon set.
