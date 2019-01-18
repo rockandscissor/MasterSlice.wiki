@@ -3,9 +3,6 @@ These are the built in theme functions that simplify common developer tasks to r
 ### `ms_get_icon( string $resourceFilename )`
 
 Retrieves the full path of the specified icon from the current favicon set.
-  
-  
-***
 
 ### Description
 
@@ -51,9 +48,6 @@ Version | Description
 ### `ms_get_color( string $storedColorName = 'masterslice' )`
 
 Retrieves the hex code of the specified colour from the stored theme colours.
-  
-  
-***
 
 ### Description
 
