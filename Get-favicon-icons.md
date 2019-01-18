@@ -29,7 +29,15 @@ To generate compatible favicon sets,  use a service like `https://realfavicongen
 
 File: functions/theme-functions.php
 
->    ms_get_icon($resourceFilename) {  
->      $icon_path = get_option('_ms_theme_icon_path', 'masterslice');  
->      return $icon_path;  
->    }  
+```php
+ms_get_icon($resourceFilename) {
+  $icon_path = get_option('_ms_theme_icon_path', 'masterslice');
+  return $icon_path;
+}
+```
+
+### Changelog
+
+Version | Description
+------- | -----------
+0.1 | Introduced
