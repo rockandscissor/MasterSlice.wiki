@@ -1,4 +1,4 @@
-## `ms_get_icon( string $resourceFilename )`
+### `ms_get_icon( string $resourceFilename )`
 
 Retrieves the full path of the specified icon from the current favicon set.
 
