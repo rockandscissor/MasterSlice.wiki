@@ -25,4 +25,9 @@ To generate compatible favicon sets you can use a service like `https://realfavi
 
 ### Source
 
-File: 
+File: functions/theme-functions.php
+
+`ms_get_icon($resourceFilename) {
+  $icon_path = get_option('_ms_theme_icon_path', 'masterslice');
+  return $icon_path;
+}`
