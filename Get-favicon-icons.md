@@ -10,6 +10,8 @@ The path returned is based on the option set in MasterSlice > Settings and by de
 
 To generate compatible favicon sets,  use a service like `https://realfavicongenerator.net`
 
+***
+
 ### Parameters
 
 `$resourceFilename`
