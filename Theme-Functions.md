@@ -1,5 +1,7 @@
-[ms_get_icon()](#ms_get_icon-string-resourcefilename-)  
-[ms_get_color()](#ms_get_color-string-storedcolorname--masterslice-)
+These are the built in theme functions that simplify common developer tasks to reduce the amount of code that needs to be written. Like everything in this theme they are optional and can be commented out or removed from the source file if not needed.
+
+[ms_get_icon](#ms_get_icon-string-resourcefilename-)  
+[ms_get_color](#ms_get_color-string-storedcolorname--masterslice-)
 
 ### `ms_get_icon( string $resourceFilename )`
 
