@@ -1,4 +1,6 @@
-These are the built in theme functions that simplify common developer tasks to reduce the amount of code that needs to be written. Like everything in this theme they are optional and can be commented out or removed from the source file if not needed:  
+These are the built in theme functions that simplify common developer tasks to reduce the amount of code that needs to be written. Like everything in this theme they are optional and can be commented out or removed from the source file if not needed:
+
+***
 
 ### `ms_get_icon( string $resourceFilename )`
 
@@ -10,20 +12,14 @@ The path returned is based on the option set in MasterSlice > Settings and by de
 
 To generate compatible favicon sets,  use a service like `https://realfavicongenerator.net`
 
-***
-
 ### Parameters
 
 `$resourceFilename`
   _(string) (required) Filename of favicon set file to retrieve._
 
-***
-
 ### Return
 
   _(string) Full path to the specified filename relative to the theme
-
-***
 
 ### Source
 
@@ -43,7 +39,6 @@ Version | Description
 0.1 | Introduced
 
 ***
-***
 
 ### `ms_get_color( string $storedColorName = 'masterslice' )`
 
@@ -53,20 +48,14 @@ Retrieves the hex code of the specified colour from the stored theme colours.
 
 The hex code returned is based on the option set in stored theme colours and by default is set to MasterSlice orange if no string is specified.
 
-***
-
 ### Parameters
 
 `$storedColorName`
   _(string) (optional) Name of a stored colour from the theme palette._
 
-***
-
 ### Return
 
   _(string) CSS formatted hex code
-
-***
 
 ### Source
 
