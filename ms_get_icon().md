@@ -8,7 +8,7 @@ Retrieves the full path of the specified icon from the current favicon set.
 
 The path returned is based on the option set in MasterSlice > Settings and by default is set to the masterslice favicon set.
 
-To generate compatible favicon sets you can use a service like `https://realfavicongenerator.net`
+To generate compatible favicon sets,  use a service like `https://realfavicongenerator.net`
 
 ### Parameters
 
