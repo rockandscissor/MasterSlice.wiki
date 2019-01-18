@@ -1,10 +1,10 @@
-# `ms_get_icon( string $resourceFilename )`
+## `ms_get_icon( string $resourceFilename )`
 
 Retrieves the full path of the specified icon from the current favicon set.
 
 ***
 
-## Description
+### Description
 
 The path returned is based on the option set in MasterSlice > Settings and by default is set to the masterslice favicon set.
 
