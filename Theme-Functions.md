@@ -1,8 +1,9 @@
+[ms_get_icon()](#ms_get_icon-string-resourcefilename-)  
+[ms_get_color()](#ms_get_color-string-storedcolorname--masterslice-)
+
 ### `ms_get_icon( string $resourceFilename )`
 
 Retrieves the full path of the specified icon from the current favicon set.
-
-***
 
 ### Description
 
@@ -33,6 +34,51 @@ File: functions/theme-functions.php
 ms_get_icon($resourceFilename) {
   $icon_path = get_option('_ms_theme_icon_path', 'masterslice');
   return $icon_path;
+}
+```
+
+### Changelog
+
+Version | Description
+------- | -----------
+0.1 | Introduced
+
+***
+***
+
+### `ms_get_color( string $storedColorName = 'masterslice' )`
+
+Retrieves the hex code of the specified colour from the stored theme colours.
+
+
+***
+
+### Description
+
+The hex code returned is based on the option set in stored theme colours and by default is set to MasterSlice orange if no string is specified.
+
+***
+
+### Parameters
+
+`$storedColorName`
+  _(string) (optional) Name of a stored colour from the theme palette._
+
+***
+
+### Return
+
+  _(string) CSS formatted hex code
+
+***
+
+### Source
+
+File: functions/theme-functions.php
+
+```php
+ms_get_color($storedColorName = 'masterslice') {
+
 }
 ```
 
